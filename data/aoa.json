@@ -1,6 +1,6 @@
 {
  "birthday": "2024-03-16",
- "updated": "2026-11-02",
+ "updated": "2026-12-14",
  "words": [
   {
    "date": "2024-06-10",
@@ -4065,6 +4065,766 @@
    "kana": null,
    "meaning": "tired",
    "pos": "adj."
+  },
+  {
+   "date": "2026-11-02",
+   "zh": "看看",
+   "ja": null,
+   "kana": null,
+   "meaning": "take a look",
+   "pos": "v."
+  },
+  {
+   "date": "2026-11-03",
+   "zh": "游泳",
+   "ja": null,
+   "kana": null,
+   "meaning": "swim",
+   "pos": "v."
+  },
+  {
+   "date": "2026-11-03",
+   "zh": null,
+   "ja": "サイ",
+   "kana": "さい",
+   "meaning": "rhino",
+   "pos": "n."
+  },
+  {
+   "date": "2026-11-03",
+   "zh": null,
+   "ja": "カバ",
+   "kana": "かば",
+   "meaning": "hippo",
+   "pos": "n."
+  },
+  {
+   "date": "2026-11-03",
+   "zh": null,
+   "ja": "キリン",
+   "kana": "きりん",
+   "meaning": "giraffe",
+   "pos": "n."
+  },
+  {
+   "date": "2026-11-03",
+   "zh": "别的",
+   "ja": null,
+   "kana": null,
+   "meaning": "other",
+   "pos": "pron."
+  },
+  {
+   "date": "2026-11-03",
+   "zh": "动物园",
+   "ja": null,
+   "kana": null,
+   "meaning": "zoo",
+   "pos": "n."
+  },
+  {
+   "date": "2026-11-03",
+   "zh": "拍照照",
+   "ja": null,
+   "kana": null,
+   "meaning": "photograph",
+   "pos": "v."
+  },
+  {
+   "date": "2026-11-03",
+   "zh": null,
+   "ja": "指切り",
+   "kana": "ゆびきり",
+   "meaning": "pinky promise",
+   "pos": "n."
+  },
+  {
+   "date": "2026-11-03",
+   "zh": "麻辣烫",
+   "ja": null,
+   "kana": null,
+   "meaning": "malatang",
+   "pos": "n."
+  },
+  {
+   "date": "2026-11-03",
+   "zh": "生病病",
+   "ja": null,
+   "kana": null,
+   "meaning": "illness",
+   "pos": "n."
+  },
+  {
+   "date": "2026-11-03",
+   "zh": "好了",
+   "ja": null,
+   "kana": null,
+   "meaning": "well",
+   "pos": "adv."
+  },
+  {
+   "date": "2026-11-03",
+   "zh": "被被",
+   "ja": null,
+   "kana": null,
+   "meaning": "quilt",
+   "pos": "n."
+  },
+  {
+   "date": "2026-11-03",
+   "zh": "枕头",
+   "ja": null,
+   "kana": null,
+   "meaning": "pillow",
+   "pos": "n."
+  },
+  {
+   "date": "2026-11-04",
+   "zh": "今天",
+   "ja": null,
+   "kana": null,
+   "meaning": "today",
+   "pos": "adv."
+  },
+  {
+   "date": "2026-11-04",
+   "zh": "明天",
+   "ja": null,
+   "kana": null,
+   "meaning": "tomorrow",
+   "pos": "adv."
+  },
+  {
+   "date": "2026-11-04",
+   "zh": "早上",
+   "ja": null,
+   "kana": null,
+   "meaning": "morning",
+   "pos": "adv."
+  },
+  {
+   "date": "2026-11-04",
+   "zh": "晚上",
+   "ja": null,
+   "kana": null,
+   "meaning": "night",
+   "pos": "adv."
+  },
+  {
+   "date": "2026-11-05",
+   "zh": null,
+   "ja": "ブルーベリー",
+   "kana": "ぶるーべりー",
+   "meaning": "blueberry",
+   "pos": "n."
+  },
+  {
+   "date": "2026-11-05",
+   "zh": "一半",
+   "ja": null,
+   "kana": null,
+   "meaning": "half",
+   "pos": "adv."
+  },
+  {
+   "date": "2026-11-06",
+   "zh": "奖励",
+   "ja": null,
+   "kana": null,
+   "meaning": "award",
+   "pos": "n."
+  },
+  {
+   "date": "2026-11-06",
+   "zh": null,
+   "ja": "触らない",
+   "kana": "ふらない",
+   "meaning": "don't touch",
+   "pos": "v."
+  },
+  {
+   "date": "2026-11-06",
+   "zh": null,
+   "ja": "もっと",
+   "kana": "もっと",
+   "meaning": "more",
+   "pos": "adv."
+  },
+  {
+   "date": "2026-11-06",
+   "zh": null,
+   "ja": "なる",
+   "kana": "なる",
+   "meaning": "change",
+   "pos": "v."
+  },
+  {
+   "date": "2026-11-06",
+   "zh": null,
+   "ja": "どうも",
+   "kana": "どうも",
+   "meaning": "Thanks",
+   "pos": "adv."
+  },
+  {
+   "date": "2026-11-07",
+   "zh": "开门",
+   "ja": null,
+   "kana": null,
+   "meaning": "open the door",
+   "pos": "ph."
+  },
+  {
+   "date": "2026-11-07",
+   "zh": null,
+   "ja": "青",
+   "kana": "あお",
+   "meaning": "blue",
+   "pos": "n."
+  },
+  {
+   "date": "2026-11-10",
+   "zh": null,
+   "ja": "カチューシャ",
+   "kana": "かちゅーしゃ",
+   "meaning": "headband",
+   "pos": "n."
+  },
+  {
+   "date": "2026-11-10",
+   "zh": "眼药水",
+   "ja": null,
+   "kana": null,
+   "meaning": "eye drops",
+   "pos": "n."
+  },
+  {
+   "date": "2026-11-10",
+   "zh": "零食",
+   "ja": null,
+   "kana": null,
+   "meaning": "snacks",
+   "pos": "n."
+  },
+  {
+   "date": "2026-11-10",
+   "zh": "大的",
+   "ja": null,
+   "kana": null,
+   "meaning": "big",
+   "pos": "adj."
+  },
+  {
+   "date": "2026-11-10",
+   "zh": null,
+   "ja": "ください",
+   "kana": "ください",
+   "meaning": "please",
+   "pos": "v."
+  },
+  {
+   "date": "2026-11-10",
+   "zh": null,
+   "ja": "ゆき",
+   "kana": "ゆき",
+   "meaning": "snow",
+   "pos": "n."
+  },
+  {
+   "date": "2026-11-11",
+   "zh": null,
+   "ja": "カンガルー",
+   "kana": "かんがるー",
+   "meaning": "kangaroo",
+   "pos": "n."
+  },
+  {
+   "date": "2026-11-12",
+   "zh": null,
+   "ja": "交換",
+   "kana": "こうかん",
+   "meaning": "exchange",
+   "pos": "n."
+  },
+  {
+   "date": "2026-11-12",
+   "zh": null,
+   "ja": "あげる",
+   "kana": "あげる",
+   "meaning": "give",
+   "pos": "v."
+  },
+  {
+   "date": "2026-11-15",
+   "zh": null,
+   "ja": "乾く",
+   "kana": "かわく",
+   "meaning": "dry",
+   "pos": "v."
+  },
+  {
+   "date": "2026-11-15",
+   "zh": null,
+   "ja": "三角形",
+   "kana": "さんかくけい",
+   "meaning": "triangle",
+   "pos": "n."
+  },
+  {
+   "date": "2026-11-15",
+   "zh": "三角形",
+   "ja": null,
+   "kana": null,
+   "meaning": "triangle",
+   "pos": "n."
+  },
+  {
+   "date": "2026-11-16",
+   "zh": "生气气",
+   "ja": null,
+   "kana": null,
+   "meaning": "angry",
+   "pos": "adj."
+  },
+  {
+   "date": "2026-11-16",
+   "zh": "南瓜",
+   "ja": null,
+   "kana": null,
+   "meaning": "pumpkin",
+   "pos": "n."
+  },
+  {
+   "date": "2026-11-16",
+   "zh": "乖乖",
+   "ja": null,
+   "kana": null,
+   "meaning": "well-behaved",
+   "pos": "adj."
+  },
+  {
+   "date": "2026-11-16",
+   "zh": "再来一口",
+   "ja": null,
+   "kana": null,
+   "meaning": "one more bite",
+   "pos": "ph."
+  },
+  {
+   "date": "2026-11-18",
+   "zh": null,
+   "ja": "変身",
+   "kana": "へんしん",
+   "meaning": "transformation",
+   "pos": "n."
+  },
+  {
+   "date": "2026-11-18",
+   "zh": null,
+   "ja": "クジラ",
+   "kana": "くじら",
+   "meaning": "whale",
+   "pos": "n."
+  },
+  {
+   "date": "2026-11-18",
+   "zh": null,
+   "ja": "オレンジ",
+   "kana": "おれんじ",
+   "meaning": "orange",
+   "pos": "n."
+  },
+  {
+   "date": "2026-11-18",
+   "zh": null,
+   "ja": "左",
+   "kana": "ひだり",
+   "meaning": "left",
+   "pos": "adv."
+  },
+  {
+   "date": "2026-11-18",
+   "zh": null,
+   "ja": "右",
+   "kana": "みぎ",
+   "meaning": "right",
+   "pos": "adv."
+  },
+  {
+   "date": "2026-11-18",
+   "zh": null,
+   "ja": "嫌い",
+   "kana": "きらい",
+   "meaning": "dislike",
+   "pos": "adj."
+  },
+  {
+   "date": "2026-11-20",
+   "zh": "沙发",
+   "ja": null,
+   "kana": null,
+   "meaning": "sofa",
+   "pos": "n."
+  },
+  {
+   "date": "2026-11-20",
+   "zh": null,
+   "ja": "女の子",
+   "kana": "おんなのこ",
+   "meaning": "girl",
+   "pos": "n."
+  },
+  {
+   "date": "2026-11-20",
+   "zh": null,
+   "ja": "男の子",
+   "kana": "おとこのこ",
+   "meaning": "boy",
+   "pos": "n."
+  },
+  {
+   "date": "2026-11-21",
+   "zh": "垃圾",
+   "ja": null,
+   "kana": null,
+   "meaning": "rubbish",
+   "pos": "n."
+  },
+  {
+   "date": "2026-11-21",
+   "zh": "喉咙",
+   "ja": null,
+   "kana": null,
+   "meaning": "throat",
+   "pos": "n."
+  },
+  {
+   "date": "2026-11-21",
+   "zh": null,
+   "ja": "喉",
+   "kana": "のど",
+   "meaning": "throat",
+   "pos": "n."
+  },
+  {
+   "date": "2026-11-23",
+   "zh": "舌头",
+   "ja": null,
+   "kana": null,
+   "meaning": "tongue",
+   "pos": "n."
+  },
+  {
+   "date": "2026-11-23",
+   "zh": null,
+   "ja": "クリスマス",
+   "kana": "くりすます",
+   "meaning": "Christmas",
+   "pos": "n."
+  },
+  {
+   "date": "2026-11-23",
+   "zh": null,
+   "ja": "サンタさん",
+   "kana": "さんたさん",
+   "meaning": "Santa Claus",
+   "pos": "n."
+  },
+  {
+   "date": "2026-11-26",
+   "zh": "棒棒",
+   "ja": null,
+   "kana": null,
+   "meaning": "well-performed",
+   "pos": "adj."
+  },
+  {
+   "date": "2026-11-28",
+   "zh": "停车场",
+   "ja": null,
+   "kana": null,
+   "meaning": "parking lot",
+   "pos": "n."
+  },
+  {
+   "date": "2026-11-28",
+   "zh": null,
+   "ja": "お掃除",
+   "kana": "おそうじ",
+   "meaning": "cleaning",
+   "pos": "n."
+  },
+  {
+   "date": "2026-11-29",
+   "zh": "轻轻的",
+   "ja": null,
+   "kana": null,
+   "meaning": "light",
+   "pos": "adj."
+  },
+  {
+   "date": "2026-11-29",
+   "zh": null,
+   "ja": "雪だるま",
+   "kana": "ゆきだるま",
+   "meaning": "snowman",
+   "pos": "n."
+  },
+  {
+   "date": "2026-11-29",
+   "zh": null,
+   "ja": "ボタン",
+   "kana": "ぼたん",
+   "meaning": "button",
+   "pos": "n."
+  },
+  {
+   "date": "2026-12-05",
+   "zh": null,
+   "ja": "クリスマスツリー",
+   "kana": "くりすますつりー",
+   "meaning": "Christmas Tree",
+   "pos": "n."
+  },
+  {
+   "date": "2026-12-05",
+   "zh": "过马路",
+   "ja": null,
+   "kana": null,
+   "meaning": "cross the road",
+   "pos": "ph."
+  },
+  {
+   "date": "2026-12-05",
+   "zh": "开车车",
+   "ja": null,
+   "kana": null,
+   "meaning": "drive",
+   "pos": "v."
+  },
+  {
+   "date": "2026-12-05",
+   "zh": null,
+   "ja": "パンどろぼう",
+   "kana": "ぱんどろぼう",
+   "meaning": "name of a character",
+   "pos": "n."
+  },
+  {
+   "date": "2026-12-05",
+   "zh": "馒头",
+   "ja": null,
+   "kana": null,
+   "meaning": "steamed bun",
+   "pos": "n."
+  },
+  {
+   "date": "2026-12-05",
+   "zh": "梳子",
+   "ja": null,
+   "kana": null,
+   "meaning": "comb",
+   "pos": "n."
+  },
+  {
+   "date": "2026-12-06",
+   "zh": null,
+   "ja": "トナカイさん",
+   "kana": "となかいさん",
+   "meaning": "reindeer",
+   "pos": "n."
+  },
+  {
+   "date": "2026-12-06",
+   "zh": null,
+   "ja": "鉛筆",
+   "kana": "えんぴつ",
+   "meaning": "pencil",
+   "pos": "n."
+  },
+  {
+   "date": "2026-12-07",
+   "zh": null,
+   "ja": "背中",
+   "kana": "せなか",
+   "meaning": "back",
+   "pos": "n."
+  },
+  {
+   "date": "2026-12-07",
+   "zh": "后背",
+   "ja": null,
+   "kana": null,
+   "meaning": "back",
+   "pos": "n."
+  },
+  {
+   "date": "2026-12-07",
+   "zh": "大拇指",
+   "ja": null,
+   "kana": null,
+   "meaning": "thumb",
+   "pos": "n."
+  },
+  {
+   "date": "2026-12-07",
+   "zh": "小拇指",
+   "ja": null,
+   "kana": null,
+   "meaning": "little finger",
+   "pos": "n."
+  },
+  {
+   "date": "2026-12-12",
+   "zh": null,
+   "ja": "晴れ",
+   "kana": "はれ",
+   "meaning": "sunny day",
+   "pos": "n."
+  },
+  {
+   "date": "2026-12-12",
+   "zh": null,
+   "ja": "曇り",
+   "kana": "くもり",
+   "meaning": "cloudy day",
+   "pos": "n."
+  },
+  {
+   "date": "2026-12-12",
+   "zh": null,
+   "ja": "嵐",
+   "kana": "あらし",
+   "meaning": "storm day",
+   "pos": "n."
+  },
+  {
+   "date": "2026-12-12",
+   "zh": "研究",
+   "ja": null,
+   "kana": null,
+   "meaning": "think",
+   "pos": "v."
+  },
+  {
+   "date": "2026-12-13",
+   "zh": "放屁屁",
+   "ja": null,
+   "kana": null,
+   "meaning": "fart",
+   "pos": "v."
+  },
+  {
+   "date": "2026-12-13",
+   "zh": "一个一个",
+   "ja": null,
+   "kana": null,
+   "meaning": "one by one",
+   "pos": "adv."
+  },
+  {
+   "date": "2026-12-13",
+   "zh": "拿",
+   "ja": null,
+   "kana": null,
+   "meaning": "take",
+   "pos": "v."
+  },
+  {
+   "date": "2026-12-13",
+   "zh": null,
+   "ja": "ように",
+   "kana": "ように",
+   "meaning": "so that",
+   "pos": "ph."
+  },
+  {
+   "date": "2026-12-13",
+   "zh": null,
+   "ja": "暖かい",
+   "kana": "あたたかい",
+   "meaning": "warm",
+   "pos": "adj."
+  },
+  {
+   "date": "2026-12-13",
+   "zh": "拉手手",
+   "ja": null,
+   "kana": null,
+   "meaning": "hold hands",
+   "pos": "v."
+  },
+  {
+   "date": "2026-12-14",
+   "zh": null,
+   "ja": "トマス",
+   "kana": "とます",
+   "meaning": "name of a character",
+   "pos": "n."
+  },
+  {
+   "date": "2026-12-14",
+   "zh": "小的",
+   "ja": null,
+   "kana": null,
+   "meaning": "small",
+   "pos": "adj."
+  },
+  {
+   "date": "2026-12-14",
+   "zh": null,
+   "ja": "大きい",
+   "kana": "おおきい",
+   "meaning": "big",
+   "pos": "adj."
+  },
+  {
+   "date": "2026-12-14",
+   "zh": null,
+   "ja": "ちっちゃい",
+   "kana": "ちっちゃい",
+   "meaning": "small",
+   "pos": "adj."
+  },
+  {
+   "date": "2026-12-14",
+   "zh": null,
+   "ja": "きいろ",
+   "kana": "きいろ",
+   "meaning": "yellow",
+   "pos": "n."
+  },
+  {
+   "date": "2026-12-14",
+   "zh": null,
+   "ja": "ピンク",
+   "kana": "ぴんく",
+   "meaning": "pink",
+   "pos": "n."
+  },
+  {
+   "date": "2026-12-14",
+   "zh": null,
+   "ja": "靴",
+   "kana": "くつ",
+   "meaning": "boots",
+   "pos": "n."
+  },
+  {
+   "date": "2026-12-14",
+   "zh": null,
+   "ja": "しろ",
+   "kana": "しろ",
+   "meaning": "white",
+   "pos": "n."
+  },
+  {
+   "date": "2026-12-14",
+   "zh": null,
+   "ja": "くろ",
+   "kana": "くろ",
+   "meaning": "black",
+   "pos": "n."
   }
  ]
 }
